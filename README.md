@@ -1,5 +1,7 @@
 # Hy4.1 Flash on two DGX Sparks: EXL3 + DFly 4
 
+> **Single-Spark counterpart:** [chishiki37/Hy4.1-Flash-EXL3-1x-DGX-Spark](https://github.com/chishiki37/Hy4.1-Flash-EXL3-1x-DGX-Spark) — one GB10, TabbyAPI + ExLlamaV3 1.7.6, 360K Q8 context, ~26 tok/s prose / 27.7 code, plus a 1M-context stress test.
+
 > **Separate no-draft comparison:** [Abliterated EXL3 vs. Xylolabs on two GB10s](benchmarks/abliterated-tp2/) — 16K cache, C1/C4/C8 throughput, settings and rank validation, plus the [quantization recipe and verification](benchmarks/abliterated-tp2/QUANTIZATION.md) and [published weights](https://huggingface.co/vikassridhar/Hy4.1-flash-Abliterated-EXL3-4.0bpw). This is not the DFly setup below.
 
 ## Required checkpoints
