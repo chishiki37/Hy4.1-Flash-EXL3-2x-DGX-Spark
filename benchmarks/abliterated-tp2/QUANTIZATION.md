@@ -9,7 +9,7 @@ This documents how the test checkpoint in the [matched TP2 comparison](README.md
 | Base model | `tencent/Hy4.1-flash` architecture (`hy_v4_flash` / HYV4Flash, 220B-class MoE) |
 | Abliterated BF16 source | [`mazinb/Hy4.1-flash-Abliterated`](https://huggingface.co/mazinb/Hy4.1-flash-Abliterated) @ `423ba68b157413317a3650da001a8b1c62129c09` — 132 shards, 440.5 GB, includes `realignment-edit.npz` |
 | Quant target spec | [`Xylolabs/Hy4.1-flash-EXL3-4.0bpw`](https://huggingface.co/Xylolabs/Hy4.1-flash-EXL3-4.0bpw/tree/64ce14a20b3bf5836e819db0b2cc232310eef619) `quantization_config.json` |
-| Published EXL3 output | [`vikassridhar/Hy4.1-flash-Abliterated-EXL3-4.0bpw`](https://huggingface.co/vikassridhar/Hy4.1-flash-Abliterated-EXL3-4.0bpw) |
+| Published EXL3 output | [`vikassridhar/Hy4.1-flash-Abliterated-EXL3-4.0bpw`](https://huggingface.co/vikassridhar/Hy4.1-flash-Abliterated-EXL3-4.0bpw) @ `b3b59bce0ad0937061dbe0fd80681429b8920e30` (25 files, 115.5 GB) |
 
 The ablation is a Lucid-style directional edit with a saved realignment edit (`realignment-edit.npz`). The BF16 source was deleted after the EXL3 output passed verification; the edit file is preserved inside the output directory.
 
