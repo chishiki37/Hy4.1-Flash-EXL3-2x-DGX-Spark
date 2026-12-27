@@ -1,0 +1,3 @@
+Hy4.1 Flash TP2 experiment
+ExLlamaV3 (turboderp-org), MIT: see LICENSE-ExLlamaV3. The integration modifies the MLA projection path.
+TensorFold (ashhart), Apache-2.0: https://github.com/ashhart/TensorFold – packed MLA projection design reference, adapted for ExLlamaV3 FP16.

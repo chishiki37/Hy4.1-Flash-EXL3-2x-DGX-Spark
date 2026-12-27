@@ -1,0 +1,204 @@
+{
+  "mia": {
+    "decode.tok_s": 25.080184704359365,
+    "decode.ttft_s": 0.25046364800004994,
+    "decode.accepted_over_drafted": null,
+    "errors": 0
+  },
+  "tony": {
+    "aggregate": 33.19798727750152,
+    "median": 31.494218983140392,
+    "upper_middle": 34.4195428946994
+  },
+  "prefill": {
+    "prefill.2048.ttft_s": 2.64776148299984,
+    "prefill.2048.tok_s": 751.2005944532882,
+    "prefill.8192.ttft_s": 7.14038550600003,
+    "prefill.8192.tok_s": 1103.5818715079845,
+    "prefill.32768.ttft_s": 26.578846360999933,
+    "prefill.32768.tok_s": 1182.331225862045,
+    "errors": 0
+  },
+  "runs": [
+    {
+      "task": "Mia essay",
+      "prompt_tokens": 56,
+      "completion_tokens": 256,
+      "accepted_draft_tokens": 118,
+      "ttft_s": 0.2799636269999155,
+      "decode_tok_s": 26.473044430921288,
+      "prefill_tok_s": 200.02598408977215,
+      "server_seconds": 9.910144027999877
+    },
+    {
+      "task": "Mia essay",
+      "prompt_tokens": 56,
+      "completion_tokens": 256,
+      "accepted_draft_tokens": 111,
+      "ttft_s": 0.25046364800004994,
+      "decode_tok_s": 24.60870278557592,
+      "prefill_tok_s": 223.585340416302,
+      "server_seconds": 10.619465711999965
+    },
+    {
+      "task": "Mia essay",
+      "prompt_tokens": 56,
+      "completion_tokens": 256,
+      "accepted_draft_tokens": 114,
+      "ttft_s": 0.24970400499978496,
+      "decode_tok_s": 25.080184704359365,
+      "prefill_tok_s": 224.26552589754507,
+      "server_seconds": 10.415406962999896
+    },
+    {
+      "task": "ISO date Python",
+      "prompt_tokens": 53,
+      "completion_tokens": 413,
+      "accepted_draft_tokens": 295,
+      "ttft_s": 0.26145339012145996,
+      "decode_tok_s": 47.521833327035786,
+      "prefill_tok_s": null,
+      "server_seconds": 8.934512326000004
+    },
+    {
+      "task": "Refrigerator",
+      "prompt_tokens": 42,
+      "completion_tokens": 481,
+      "accepted_draft_tokens": 250,
+      "ttft_s": 0.23478221893310547,
+      "decode_tok_s": 28.568895071581384,
+      "prefill_tok_s": null,
+      "server_seconds": 17.12682249999989
+    },
+    {
+      "task": "Retail tips",
+      "prompt_tokens": 43,
+      "completion_tokens": 375,
+      "accepted_draft_tokens": 159,
+      "ttft_s": 0.2438983917236328,
+      "decode_tok_s": 24.568759524160953,
+      "prefill_tok_s": null,
+      "server_seconds": 15.46377683600008
+    },
+    {
+      "task": "Train arithmetic",
+      "prompt_tokens": 71,
+      "completion_tokens": 489,
+      "accepted_draft_tokens": 368,
+      "ttft_s": 1.090756893157959,
+      "decode_tok_s": 54.87720173881892,
+      "prefill_tok_s": null,
+      "server_seconds": 9.981501577000017
+    },
+    {
+      "task": "Boot description",
+      "prompt_tokens": 49,
+      "completion_tokens": 332,
+      "accepted_draft_tokens": 142,
+      "ttft_s": 0.25841712951660156,
+      "decode_tok_s": 23.734958647702538,
+      "prefill_tok_s": null,
+      "server_seconds": 14.201650082000015
+    },
+    {
+      "task": "Translation",
+      "prompt_tokens": 56,
+      "completion_tokens": 512,
+      "accepted_draft_tokens": 309,
+      "ttft_s": 0.25491881370544434,
+      "decode_tok_s": 34.4195428946994,
+      "prefill_tok_s": null,
+      "server_seconds": 15.097251483000036
+    },
+    {
+      "task": "Mia prefill 2048",
+      "prompt_tokens": 1995,
+      "completion_tokens": 1,
+      "accepted_draft_tokens": 0,
+      "ttft_s": 3.656605367000111,
+      "decode_tok_s": null,
+      "prefill_tok_s": 545.5879975466709,
+      "server_seconds": 3.652394437999874
+    },
+    {
+      "task": "Mia prefill 2048",
+      "prompt_tokens": 1989,
+      "completion_tokens": 1,
+      "accepted_draft_tokens": 0,
+      "ttft_s": 2.64776148299984,
+      "decode_tok_s": null,
+      "prefill_tok_s": 751.2005944532882,
+      "server_seconds": 2.6471279990000767
+    },
+    {
+      "task": "Mia prefill 2048",
+      "prompt_tokens": 1995,
+      "completion_tokens": 1,
+      "accepted_draft_tokens": 0,
+      "ttft_s": 2.604220291999809,
+      "decode_tok_s": null,
+      "prefill_tok_s": 766.0642251074765,
+      "server_seconds": 2.6021534199999223
+    },
+    {
+      "task": "Mia prefill 8192",
+      "prompt_tokens": 7879,
+      "completion_tokens": 1,
+      "accepted_draft_tokens": 0,
+      "ttft_s": 7.2492060579998,
+      "decode_tok_s": null,
+      "prefill_tok_s": 1086.877643835934,
+      "server_seconds": 7.2363794000000325
+    },
+    {
+      "task": "Mia prefill 8192",
+      "prompt_tokens": 7880,
+      "completion_tokens": 1,
+      "accepted_draft_tokens": 0,
+      "ttft_s": 7.14038550600003,
+      "decode_tok_s": null,
+      "prefill_tok_s": 1103.5818715079845,
+      "server_seconds": 7.130526790999966
+    },
+    {
+      "task": "Mia prefill 8192",
+      "prompt_tokens": 7890,
+      "completion_tokens": 1,
+      "accepted_draft_tokens": 0,
+      "ttft_s": 7.035857191000105,
+      "decode_tok_s": null,
+      "prefill_tok_s": 1121.398542610056,
+      "server_seconds": 7.025138267000102
+    },
+    {
+      "task": "Mia prefill 32768",
+      "prompt_tokens": 31425,
+      "completion_tokens": 1,
+      "accepted_draft_tokens": 0,
+      "ttft_s": 26.578846360999933,
+      "decode_tok_s": null,
+      "prefill_tok_s": 1182.331225862045,
+      "server_seconds": 26.54760198300005
+    },
+    {
+      "task": "Mia prefill 32768",
+      "prompt_tokens": 31434,
+      "completion_tokens": 1,
+      "accepted_draft_tokens": 0,
+      "ttft_s": 26.509355545999824,
+      "decode_tok_s": null,
+      "prefill_tok_s": 1185.7700556113025,
+      "server_seconds": 26.48213048399998
+    },
+    {
+      "task": "Mia prefill 32768",
+      "prompt_tokens": 31437,
+      "completion_tokens": 1,
+      "accepted_draft_tokens": 0,
+      "ttft_s": 26.63648754499991,
+      "decode_tok_s": null,
+      "prefill_tok_s": 1180.223178708907,
+      "server_seconds": 26.60119830299982
+    }
+  ]
+}
