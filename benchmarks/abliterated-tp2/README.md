@@ -5,8 +5,14 @@ On two NVIDIA GB10 nodes, the abliterated quant delivered **24.92 tokens/s for o
 ## Checkpoints
 
 - Reference: [Xylolabs/Hy4.1-flash-EXL3-4.0bpw](https://huggingface.co/Xylolabs/Hy4.1-flash-EXL3-4.0bpw/tree/64ce14a20b3bf5836e819db0b2cc232310eef619).
-- Test: `Hy4.1-flash-Abliterated-EXL3-4.0bpw`, local EXL3 conversion, 4.07 bpw, 6-bit head and vision, `mul1`, automatic output scales, 283 calibration windows of 2,048 tokens. The [model page](https://huggingface.co/vikassridhar/Hy4.1-flash-Abliterated-EXL3-4.0bpw) had no downloadable shards at publication. No public weight revision was verified. The measured local index SHA-256 is `ae7eb8edce32424a532cce118d224706b7fce8113cc71c72ed152dcc2bd04394` (index only, not a weight digest).
+- Test: [`vikassridhar/Hy4.1-flash-Abliterated-EXL3-4.0bpw`](https://huggingface.co/vikassridhar/Hy4.1-flash-Abliterated-EXL3-4.0bpw), a local EXL3 conversion of [`mazinb/Hy4.1-flash-Abliterated`](https://huggingface.co/mazinb/Hy4.1-flash-Abliterated) (BF16), 4.07 bpw, 6-bit head and vision, `mul1`, automatic output scales, 283 calibration windows of 2,048 tokens. The 115 GB weight upload to the model page was still in progress at publication; the benchmark used the verified local copy, not a downloaded public revision. The measured local index SHA-256 is `ae7eb8edce32424a532cce118d224706b7fce8113cc71c72ed152dcc2bd04394` (index only, not a weight digest).
 - Each node had a read-only local copy of the test checkpoint: 11 indexed shards plus `ngram_embedding.safetensors` (33,000,337,152 bytes). Total staged files: 115,497,051,797 bytes per node. The test index has 223 DFly entries versus zero in the reference. Neither run instantiated an MTP model or used speculative decoding.
+
+## Quantization
+
+The test checkpoint was converted with ExLlamaV3 (converter 1.7.6) to match the Xylolabs EXL3 allocation exactly: all 63,407 bit-rated entries matched with zero mismatches, 4.07135 bpw excluding the head. Structural checks and a CUDA generation smoke (`Paris`) passed; `realignment-edit.npz` was preserved with an identical SHA-256. The conversion recovered from an Engram OOM and a host reboot via checkpoint resume.
+
+Full provenance, conversion command, target-spec table, verification manifest and recovery notes: **[QUANTIZATION.md](QUANTIZATION.md)** · raw [`quantization-verified.json`](quantization-verified.json).
 
 ## Results
 

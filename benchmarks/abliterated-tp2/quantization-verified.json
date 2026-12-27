@@ -1,0 +1,37 @@
+{
+  "actual": {
+    "quant_method": "exl3",
+    "bits": 4.07,
+    "head_bits": 6,
+    "vision_bits": 6,
+    "codebook": "mul1",
+    "out_scales": "auto",
+    "calibration": {
+      "rows": 283,
+      "cols": 2048
+    },
+    "version": "1.7.6"
+  },
+  "reference": {
+    "quant_method": "exl3",
+    "bits": 4.07,
+    "head_bits": 6,
+    "vision_bits": 6,
+    "codebook": "mul1",
+    "out_scales": "auto",
+    "calibration": {
+      "rows": 283,
+      "cols": 2048
+    },
+    "version": "1.7.5"
+  },
+  "shards": 12,
+  "indexed": 255577,
+  "keys": 255597,
+  "weight_bytes": 115383246676,
+  "total_top_level_bytes": 115497051797,
+  "edit": "ecad1200785f92bbc8856a87ae1b188c8b4b7540174fdd36705f191414f7f923",
+  "smoke": "Paris",
+  "model_shards": 11,
+  "ngram_bytes": 33000337152
+}

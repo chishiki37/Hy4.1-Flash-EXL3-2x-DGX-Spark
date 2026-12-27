@@ -1,6 +1,6 @@
 # Hy4.1 Flash on two DGX Sparks: EXL3 + DFly 4
 
-> **Separate no-draft comparison:** [Abliterated EXL3 vs. Xylolabs on two GB10s](benchmarks/abliterated-tp2/) — 16K cache, C1/C4/C8 throughput, settings and rank validation. This is not the DFly setup below.
+> **Separate no-draft comparison:** [Abliterated EXL3 vs. Xylolabs on two GB10s](benchmarks/abliterated-tp2/) — 16K cache, C1/C4/C8 throughput, settings and rank validation, plus the [quantization recipe and verification](benchmarks/abliterated-tp2/QUANTIZATION.md) and [published weights](https://huggingface.co/vikassridhar/Hy4.1-flash-Abliterated-EXL3-4.0bpw). This is not the DFly setup below.
 
 ## Required checkpoints
 
